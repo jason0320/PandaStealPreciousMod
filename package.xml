@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Meta>
+  <title>Panda's Steal Precious Mod</title>
+  <id>Mod_PandaStealPreciousMod</id>
+  <author>Now Happy Panda</author>
+  <loadPriority>100</loadPriority>
+  <description>Allow stealing precious items</description>
+  <version>0.23.291</version>
+</Meta>
